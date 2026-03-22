@@ -8,7 +8,7 @@ Bienvenido al repositorio oficial de distribución de **MetriEdge**. Aquí encon
 
 Para obtener la última versión optimizada, haz clic en el siguiente enlace:
 
-[**📥 Descargar MetriEdge EA (Última Versión)**](https://github.com/TU_USUARIO/TU_REPO/releases/latest)
+[[**📥 Descargar MetriEdge EA (Última Versión)**](https://github.com/ArkadCode/MetriEdge-Downloads/releases/latest)]
 
 ---
 
